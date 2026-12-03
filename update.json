@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.60",
-    "tag": "v6.13.60",
-    "asset": "zaoshuji-setup-6.13.60.exe",
-    "size": 84176310,
-    "sha256": "9a85d9a9959017512d9f94cd3bd4c6af7ea78f540a60379a701b6820056ac27d",
-    "notes": "世界快照/退回、关系面板、对话预算+后台生成、地图皮肤随包、地面层导出导入、中文分类、包体 81MB",
+    "version": "6.13.61",
+    "tag": "v6.13.61",
+    "asset": "zaoshuji-setup-6.13.61.exe",
+    "size": 84175487,
+    "sha256": "bf6134f4c79d2c737c5092f0de409b4c2bc2d1c29a52d8eca365220062559674",
+    "notes": "瓦片 24px、世界快照/退回、关系面板、对话优化、地图皮肤随包、图层、中文分类、固定打包、测试，包体 81MB",
     "updated": "2026-12-03"
   },
   "pro": {
-    "version": "1.6.81",
-    "tag": "v1.6.81",
-    "asset": "zaoshuji-pro-setup-1.6.81.exe",
-    "size": 84914093,
-    "sha256": "74f809a6046442da3c67f9077e104c4cbd44a6e1e0d1902d58840fa90623cf78",
-    "notes": "同个人版：世界快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
+    "version": "1.6.82",
+    "tag": "v1.6.82",
+    "asset": "zaoshuji-pro-setup-1.6.82.exe",
+    "size": 84915144,
+    "sha256": "a7554e1bf893b61a9f8075606d183f8fc590c641e45db7fe42ba57528482f74b",
+    "notes": "同个人版：瓦片 24px、快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
     "updated": "2026-12-03"
   }
 }
