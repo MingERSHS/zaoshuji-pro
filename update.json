@@ -1,19 +1,19 @@
 {
   "personal": {
-    "version": "6.13.64",
-    "tag": "v6.13.64",
-    "asset": "zaoshuji-setup-6.13.64.exe",
-    "size": 84201196,
-    "sha256": "4805bbdccee3f00458cdd1adb103d360433154bab6ce7d18d345a37e62b682b8",
+    "version": "6.13.65",
+    "tag": "v6.13.65",
+    "asset": "zaoshuji-setup-6.13.65.exe",
+    "size": 84200439,
+    "sha256": "742d592276ac2dcf691a336bca8a4d41b1131e517736fecde176466490901040",
     "notes": "房子重画：坡顶瓦垄、烟囱老虎窗、窗套窗台百叶花箱、门罩台阶；门窗按楼的模数算，不再一整面窗格",
     "updated": "2026-12-03"
   },
   "pro": {
-    "version": "1.6.85",
-    "tag": "v1.6.85",
-    "asset": "zaoshuji-pro-setup-1.6.85.exe",
-    "size": 257581714,
-    "sha256": "d1fb73ce83b2275b9a10b6d309ef88af75316ffefeda8878aba7e806d9f5909b",
+    "version": "1.6.86",
+    "tag": "v1.6.86",
+    "asset": "zaoshuji-pro-setup-1.6.86.exe",
+    "size": 257581524,
+    "sha256": "0354d3fc4192cbe0b40db7ca224d5abd3196e2e125ea17f77251863245e6c292",
     "notes": "同个人版：房子重画（瓦垄、烟囱老虎窗、窗套窗台、门罩台阶），门窗按楼的模数算，不再一整面窗格",
     "updated": "2026-12-03"
   }
