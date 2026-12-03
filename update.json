@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.63",
-    "tag": "v6.13.63",
-    "asset": "zaoshuji-setup-6.13.63.exe",
-    "size": 84184216,
-    "sha256": "47f26dc52cf2191a6d5dbaae753175ff8fd1dd6532b053472dbdfdc993ab3e2b",
-    "notes": "48px tileset 导入/还原、大建筑立面、快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
+    "version": "6.13.64",
+    "tag": "v6.13.64",
+    "asset": "zaoshuji-setup-6.13.64.exe",
+    "size": 84201196,
+    "sha256": "4805bbdccee3f00458cdd1adb103d360433154bab6ce7d18d345a37e62b682b8",
+    "notes": "房子重画：坡顶瓦垄、烟囱老虎窗、窗套窗台百叶花箱、门罩台阶；门窗按楼的模数算，不再一整面窗格",
     "updated": "2026-12-03"
   },
   "pro": {
-    "version": "1.6.84",
-    "tag": "v1.6.84",
-    "asset": "zaoshuji-pro-setup-1.6.84.exe",
-    "size": 84922070,
-    "sha256": "6648d0850e56388d1c77f2e0819b6c5aa0f85a55894e5b880daf757b03aadfa4",
-    "notes": "同个人版：48px tileset 导入/还原、大建筑立面、快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
+    "version": "1.6.85",
+    "tag": "v1.6.85",
+    "asset": "zaoshuji-pro-setup-1.6.85.exe",
+    "size": 257581714,
+    "sha256": "d1fb73ce83b2275b9a10b6d309ef88af75316ffefeda8878aba7e806d9f5909b",
+    "notes": "同个人版：房子重画（瓦垄、烟囱老虎窗、窗套窗台、门罩台阶），门窗按楼的模数算，不再一整面窗格",
     "updated": "2026-12-03"
   }
 }
