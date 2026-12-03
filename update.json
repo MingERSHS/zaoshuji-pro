@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.62",
-    "tag": "v6.13.62",
-    "asset": "zaoshuji-setup-6.13.62.exe",
-    "size": 84177242,
-    "sha256": "7ab8cf56b27dad7cd9f4a6d6f38ce81c583682f8fdc366e9dfdb5074607edd0a",
-    "notes": "大建筑统一立面、瓦片 24px、世界快照/退回、关系面板、对话优化、地图皮肤随包、图层、中文分类、包体 81MB",
+    "version": "6.13.63",
+    "tag": "v6.13.63",
+    "asset": "zaoshuji-setup-6.13.63.exe",
+    "size": 84184216,
+    "sha256": "47f26dc52cf2191a6d5dbaae753175ff8fd1dd6532b053472dbdfdc993ab3e2b",
+    "notes": "48px tileset 导入/还原、大建筑立面、快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
     "updated": "2026-12-03"
   },
   "pro": {
-    "version": "1.6.83",
-    "tag": "v1.6.83",
-    "asset": "zaoshuji-pro-setup-1.6.83.exe",
-    "size": 84915742,
-    "sha256": "6b61dddb8e9765f06c0a0f0d8c859059e484cc63fcf00b9fac039bea9a77dc77",
-    "notes": "同个人版：大建筑统一立面、瓦片 24px、快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
+    "version": "1.6.84",
+    "tag": "v1.6.84",
+    "asset": "zaoshuji-pro-setup-1.6.84.exe",
+    "size": 84922070,
+    "sha256": "6648d0850e56388d1c77f2e0819b6c5aa0f85a55894e5b880daf757b03aadfa4",
+    "notes": "同个人版：48px tileset 导入/还原、大建筑立面、快照/退回、关系、对话优化、皮肤随包、图层、中文分类，包体 81MB",
     "updated": "2026-12-03"
   }
 }
