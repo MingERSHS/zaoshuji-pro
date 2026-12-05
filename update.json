@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.81",
-    "tag": "v6.13.81",
-    "asset": "zaoshuji-setup-6.13.81.exe",
-    "size": 72860319,
-    "sha256": "54cee77353aa235cb38557695b9805e95dc34d425433c9a02d47c5c5d57cdcd1",
-    "notes": "个人版也上左右分栏对比：改稿/重排后左原版右新版、改了 N 处、字数变化；右栏可直接改",
+    "version": "6.13.82",
+    "tag": "v6.13.82",
+    "asset": "zaoshuji-setup-6.13.82.exe",
+    "size": 72874000,
+    "sha256": "3ab10892c2e04763b9a5aa824c17fd14e9d1626b3b9617ec7289fcd3f70fcc13",
+    "notes": "全库搜索 / 灵感存细纲 / 写完自检 / 写作统计 / 细纲对照 / 导出单文件",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.01",
-    "tag": "v1.7.01",
-    "asset": "zaoshuji-pro-setup-1.7.01.exe",
-    "size": 73523852,
-    "sha256": "41c2808369dbdcd8bacea8895e1b194e5e7328d3c869471d6d76f27397c1ed9c",
-    "notes": "同个人版：图库只留四类，安装包小 11MB；换皮 id 自动迁移；旧图库残留自动清理",
+    "version": "1.7.02",
+    "tag": "v1.7.02",
+    "asset": "zaoshuji-pro-setup-1.7.02.exe",
+    "size": 73538192,
+    "sha256": "8a57080c1155c2bce445139500fe8c91760cf708ae7ed94b48f352de5b3fd1f9",
+    "notes": "同个人版：搜索、灵感存细纲、写完自检、写作统计、细纲对照、导出单文件",
     "updated": "2026-12-05"
   }
 }
