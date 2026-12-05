@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.92",
-    "tag": "v6.13.92",
-    "asset": "zaoshuji-setup-6.13.92.exe",
-    "size": 72891281,
-    "sha256": "145ddf06edb014cdd776370df8f9d368fd7d9351eb57ca860e88a7b8713841ab",
-    "notes": "写正文守门补全：字数 / 复制上文 / 跳细纲事件，提示条常驻",
+    "version": "6.13.93",
+    "tag": "v6.13.93",
+    "asset": "zaoshuji-setup-6.13.93.exe",
+    "size": 72893488,
+    "sha256": "e1fdd29022f53bdc393e53a1295f00d3d53f2c1c33ad14640e712276a3b5d2ad",
+    "notes": "人物关系网升级：短称呼能认，外加同章出场虚线边",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.12",
-    "tag": "v1.7.12",
-    "asset": "zaoshuji-pro-setup-1.7.12.exe",
-    "size": 73556836,
-    "sha256": "e0d3237666a00664cc36d737d5bc9a2c0df551b6b6c4be8007acfadea89e2ea5",
-    "notes": "同个人版：写正文守门补全，提示条常驻",
+    "version": "1.7.13",
+    "tag": "v1.7.13",
+    "asset": "zaoshuji-pro-setup-1.7.13.exe",
+    "size": 73555383,
+    "sha256": "9ac9e9198d51f68834fa09be4aa21ed598525af98c6a5bba06f3debfbd48a18f",
+    "notes": "同个人版：关系网短称呼 + 同章出场虚线边",
     "updated": "2026-12-05"
   }
 }
