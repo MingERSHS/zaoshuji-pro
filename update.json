@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.78",
-    "tag": "v6.13.78",
-    "asset": "zaoshuji-setup-6.13.78.exe",
-    "size": 84249451,
-    "sha256": "7a9d058a6afb25f35281c0630a211927fb1033aea83f4c8a8cee56ddb6b3a7a8",
-    "notes": "控节奏重排后点「替换进正文」会自动关窗并直接进对比：改过的句子标红、悬停看原句、底部有改前/改后卡片；之前替换只是换文字，不触发对比",
+    "version": "6.13.80",
+    "tag": "v6.13.80",
+    "asset": "zaoshuji-setup-6.13.80.exe",
+    "size": 72857067,
+    "sha256": "c7bb8be1e08f0eec6cd0c1a9ffa1974c007915cac152d831283d1b5aa58466b9",
+    "notes": "图库真删了：只留人物/建筑/装饰/树四类（863 类、13808 张），怪物/武器/吃的/载具/图标全删；安装包从 84MB 降到 73MB；已存过换皮的图自动迁到新 id；旧图库残留启动时自动清掉",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.6.99",
-    "tag": "v1.6.99",
-    "asset": "zaoshuji-pro-setup-1.6.99.exe",
-    "size": 84915453,
-    "sha256": "1eb030938f6a0c5d02d92f6319576b1c73eab03d6afbcbb9a69f2b13898ec6e5",
-    "notes": "同个人版：替换进正文后自动关窗并进对比——Pro 是左右分栏（左改前右改后），顶部显示改了 N 处与字数变化",
+    "version": "1.7.01",
+    "tag": "v1.7.01",
+    "asset": "zaoshuji-pro-setup-1.7.01.exe",
+    "size": 73523852,
+    "sha256": "41c2808369dbdcd8bacea8895e1b194e5e7328d3c869471d6d76f27397c1ed9c",
+    "notes": "同个人版：图库只留四类，安装包小 11MB；换皮 id 自动迁移；旧图库残留自动清理",
     "updated": "2026-12-05"
   }
 }
