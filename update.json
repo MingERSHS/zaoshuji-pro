@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.93",
-    "tag": "v6.13.93",
-    "asset": "zaoshuji-setup-6.13.93.exe",
-    "size": 72893488,
-    "sha256": "e1fdd29022f53bdc393e53a1295f00d3d53f2c1c33ad14640e712276a3b5d2ad",
-    "notes": "人物关系网升级：短称呼能认，外加同章出场虚线边",
+    "version": "6.13.94",
+    "tag": "v6.13.94",
+    "asset": "zaoshuji-setup-6.13.94.exe",
+    "size": 72894646,
+    "sha256": "a65591bc000d2ef4c52a1b5eaf548ea05f8439d93d70adbadb88c18dce36cf69",
+    "notes": "修空白提示条：伏笔/守门提示没内容时不再显示",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.13",
-    "tag": "v1.7.13",
-    "asset": "zaoshuji-pro-setup-1.7.13.exe",
-    "size": 73555383,
-    "sha256": "9ac9e9198d51f68834fa09be4aa21ed598525af98c6a5bba06f3debfbd48a18f",
-    "notes": "同个人版：关系网短称呼 + 同章出场虚线边",
+    "version": "1.7.14",
+    "tag": "v1.7.14",
+    "asset": "zaoshuji-pro-setup-1.7.14.exe",
+    "size": 73555974,
+    "sha256": "90adc7050f021bc83ff1345d766fc0d64fbc2ff4f0190d5f7fd9f5aaa2b3f69a",
+    "notes": "同个人版：修空白提示条",
     "updated": "2026-12-05"
   }
 }
