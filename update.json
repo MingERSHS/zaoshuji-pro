@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.98",
-    "tag": "v6.13.98",
-    "asset": "zaoshuji-setup-6.13.98.exe",
-    "size": 72904357,
-    "sha256": "e673a051313f2fdcaafbcae50f4896fba721765b5d1f1013493bd6a63572a01a",
-    "notes": "按这个改升级：钩子/细纲/冲突/字数整章重写并回验",
+    "version": "6.13.99",
+    "tag": "v6.13.99",
+    "asset": "zaoshuji-setup-6.13.99.exe",
+    "size": 72909553,
+    "sha256": "55a2be7902027033238356b195d44549926cfac46e2a37bdda3f473df82f9f38",
+    "notes": "按这个改升级：钩子/细纲/冲突/字数都整章重写并回验",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.18",
-    "tag": "v1.7.18",
-    "asset": "zaoshuji-pro-setup-1.7.18.exe",
-    "size": 73568399,
-    "sha256": "07bdfe9b7f430b312cfbad8afd7503ec748dac40c4ed6e3f21163d933905b0c0",
-    "notes": "同个人版：按这个改整章重写并回验",
+    "version": "1.7.19",
+    "tag": "v1.7.19",
+    "asset": "zaoshuji-pro-setup-1.7.19.exe",
+    "size": 73568280,
+    "sha256": "7265378c6b0e394e1825a515e7b0195ae38a578296a6e186e766de75447b250d",
+    "notes": "同个人版：对白占比固定 68%",
     "updated": "2026-12-05"
   }
 }
