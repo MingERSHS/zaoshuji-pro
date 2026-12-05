@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.100",
-    "tag": "v6.13.100",
-    "asset": "zaoshuji-setup-6.13.100.exe",
-    "size": 72907953,
-    "sha256": "ebb09e01d4b76e40c34153ad281382f7826d00d0c139e76d424080a801002344",
+    "version": "6.13.101",
+    "tag": "v6.13.101",
+    "asset": "zaoshuji-setup-6.13.101.exe",
+    "size": 72910361,
+    "sha256": "ad11bbeb10cf06167b59b1d727f6918b66e8bdf2708b4a858de40061cd324bf9",
     "notes": "按这个改升级：钩子/细纲/冲突/字数都整章重写并回验",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.20",
-    "tag": "v1.7.20",
-    "asset": "zaoshuji-pro-setup-1.7.20.exe",
-    "size": 73568403,
-    "sha256": "3d90741a6d16d1454c30939aee8ae32ef4a95f9794dbe9f135c2e772ecc376d4",
-    "notes": "同个人版：修重复对话 + 关系网细化",
+    "version": "1.7.21",
+    "tag": "v1.7.21",
+    "asset": "zaoshuji-pro-setup-1.7.21.exe",
+    "size": 73571511,
+    "sha256": "e1e409a6035480e9cae87de7a56c4b88040a1acd9667a52efc24a034b60067fe",
+    "notes": "同个人版：修进度条文字对比度",
     "updated": "2026-12-05"
   }
 }
