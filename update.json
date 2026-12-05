@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.90",
-    "tag": "v6.13.90",
-    "asset": "zaoshuji-setup-6.13.90.exe",
-    "size": 72880909,
-    "sha256": "1cb8fd04381444f14098722b64787606b8c66c1b17def8c6049c75bad082affa",
-    "notes": "全库搜索 / 灵感存细纲 / 写完自检 / 写作统计 / 细纲对照 / 导出单文件",
+    "version": "6.13.92",
+    "tag": "v6.13.92",
+    "asset": "zaoshuji-setup-6.13.92.exe",
+    "size": 72891281,
+    "sha256": "145ddf06edb014cdd776370df8f9d368fd7d9351eb57ca860e88a7b8713841ab",
+    "notes": "写正文守门补全：字数 / 复制上文 / 跳细纲事件，提示条常驻",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.10",
-    "tag": "v1.7.10",
-    "asset": "zaoshuji-pro-setup-1.7.10.exe",
-    "size": 73543069,
-    "sha256": "39a2ff7ed93b9e9a268d8e6ccdbdf1259facfbf230ad141e2d59eb046c921113",
-    "notes": "同个人版：搜索、灵感存细纲、写完自检、写作统计、细纲对照、导出单文件",
+    "version": "1.7.12",
+    "tag": "v1.7.12",
+    "asset": "zaoshuji-pro-setup-1.7.12.exe",
+    "size": 73556836,
+    "sha256": "e0d3237666a00664cc36d737d5bc9a2c0df551b6b6c4be8007acfadea89e2ea5",
+    "notes": "同个人版：写正文守门补全，提示条常驻",
     "updated": "2026-12-05"
   }
 }
