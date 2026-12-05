@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.104",
-    "tag": "v6.13.104",
-    "asset": "zaoshuji-setup-6.13.104.exe",
-    "size": 72912899,
-    "sha256": "349d059228a5a9090c6558f1404e9f5f8729cf8bb970c6cc073645a9b11d1f4a",
-    "notes": "三份并列最高优先级：文风宪法 + 写作规定 + 文风卡，都必须执行",
+    "version": "6.13.105",
+    "tag": "v6.13.105",
+    "asset": "zaoshuji-setup-6.13.105.exe",
+    "size": 72914718,
+    "sha256": "03e15cdb31958013fce63f80f31253afcfe6343c7e1ae8c0366ea85b4c5f8f32",
+    "notes": "对白硬要求让位内心戏文风卡；段落长短不再削平",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.24",
-    "tag": "v1.7.24",
-    "asset": "zaoshuji-pro-setup-1.7.24.exe",
-    "size": 73573697,
-    "sha256": "021df627f32c267fcfbefb51871f62f17f7e6ef15ac34538c5c8bb47d2a28040",
-    "notes": "同个人版：三份并列最高优先级",
+    "version": "1.7.25",
+    "tag": "v1.7.25",
+    "asset": "zaoshuji-pro-setup-1.7.25.exe",
+    "size": 73576964,
+    "sha256": "0305ce6e2ed47eae2b618f8dfffd82b8b3594d8056dbdd6867f35e3a1a8689b3",
+    "notes": "同个人版：修人工率",
     "updated": "2026-12-05"
   }
 }
