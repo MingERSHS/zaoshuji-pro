@@ -1,13 +1,4 @@
 {
-  "personal": {
-    "version": "6.13.111",
-    "tag": "v6.13.111",
-    "asset": "zaoshuji-setup-6.13.111.exe",
-    "size": 73205516,
-    "sha256": "2b2ac94340d82468655cd578daf12128bb55c56d8c437864b4734d04cab77df2",
-    "notes": "字数三道硬卡 + AI 率体检 12 项；朱雀人工率稳定 96% 附近",
-    "updated": "2026-12-05"
-  },
   "pro": {
     "version": "1.7.31",
     "tag": "v1.7.31",
