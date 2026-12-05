@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.103",
-    "tag": "v6.13.103",
-    "asset": "zaoshuji-setup-6.13.103.exe",
-    "size": 72912914,
-    "sha256": "ad464d78ba534b382f1176d0498eda151879a124a6ea307d9dbc04cea74edfef",
-    "notes": "按这个改升级：钩子/细纲/冲突/字数都整章重写并回验",
+    "version": "6.13.104",
+    "tag": "v6.13.104",
+    "asset": "zaoshuji-setup-6.13.104.exe",
+    "size": 72912899,
+    "sha256": "349d059228a5a9090c6558f1404e9f5f8729cf8bb970c6cc073645a9b11d1f4a",
+    "notes": "三份并列最高优先级：文风宪法 + 写作规定 + 文风卡，都必须执行",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.23",
-    "tag": "v1.7.23",
-    "asset": "zaoshuji-pro-setup-1.7.23.exe",
-    "size": 73575747,
-    "sha256": "7c55c97845f0119bfe682e71a148a7dbedc0deebea30dd1e53406c32534ca829",
-    "notes": "同个人版：文风卡优先、评价按位置、对话按钮挪位",
+    "version": "1.7.24",
+    "tag": "v1.7.24",
+    "asset": "zaoshuji-pro-setup-1.7.24.exe",
+    "size": 73573697,
+    "sha256": "021df627f32c267fcfbefb51871f62f17f7e6ef15ac34538c5c8bb47d2a28040",
+    "notes": "同个人版：三份并列最高优先级",
     "updated": "2026-12-05"
   }
 }
