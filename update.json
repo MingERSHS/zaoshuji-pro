@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.102",
-    "tag": "v6.13.102",
-    "asset": "zaoshuji-setup-6.13.102.exe",
-    "size": 72910843,
-    "sha256": "cda133f13dc5b84addbc5b7123be10543a0b1f3121162f8dc5c7bdd409fe5e15",
+    "version": "6.13.103",
+    "tag": "v6.13.103",
+    "asset": "zaoshuji-setup-6.13.103.exe",
+    "size": 72912914,
+    "sha256": "ad464d78ba534b382f1176d0498eda151879a124a6ea307d9dbc04cea74edfef",
     "notes": "按这个改升级：钩子/细纲/冲突/字数都整章重写并回验",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.22",
-    "tag": "v1.7.22",
-    "asset": "zaoshuji-pro-setup-1.7.22.exe",
-    "size": 73572291,
-    "sha256": "0a763d6ffe8a2e349cc85c68823ffa45963c382777e4409a08b74bb86e6cea02",
-    "notes": "同个人版：对话框固定高度",
+    "version": "1.7.23",
+    "tag": "v1.7.23",
+    "asset": "zaoshuji-pro-setup-1.7.23.exe",
+    "size": 73575747,
+    "sha256": "7c55c97845f0119bfe682e71a148a7dbedc0deebea30dd1e53406c32534ca829",
+    "notes": "同个人版：文风卡优先、评价按位置、对话按钮挪位",
     "updated": "2026-12-05"
   }
 }
