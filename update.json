@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.95",
-    "tag": "v6.13.95",
-    "asset": "zaoshuji-setup-6.13.95.exe",
-    "size": 72895331,
-    "sha256": "bcbc240512b0de342f7b17f2a2cdf3fee4b43a16e1feb0097239f01b3aba3f8b",
-    "notes": "文风宪法新增「句子的收束」；注入去掉附录后按 9000 字送",
+    "version": "6.13.96",
+    "tag": "v6.13.96",
+    "asset": "zaoshuji-setup-6.13.96.exe",
+    "size": 72899421,
+    "sha256": "2a1e834261a63794fd01ec3cd14ef9d7013ada89e9e1ece07599faca1a1d7e4e",
+    "notes": "进度条可见；按方案改会验指标（对白占比真涨才算过）",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.15",
-    "tag": "v1.7.15",
-    "asset": "zaoshuji-pro-setup-1.7.15.exe",
-    "size": 73559506,
-    "sha256": "36b046ad35e3fdf008cb59f88695b32bcbc327f85790cf7f162f94cb2078dd9b",
-    "notes": "同个人版：文风宪法「句子的收束」+ 注入范围扩大",
+    "version": "1.7.16",
+    "tag": "v1.7.16",
+    "asset": "zaoshuji-pro-setup-1.7.16.exe",
+    "size": 73559245,
+    "sha256": "147441824c8f5b02c1a467aa0a4ceed5902020636b498ca878ae42037e40e995",
+    "notes": "同个人版：进度条 + 按方案改验指标",
     "updated": "2026-12-05"
   }
 }
