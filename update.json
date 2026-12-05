@@ -1,19 +1,19 @@
 {
   "personal": {
-    "version": "6.13.82",
-    "tag": "v6.13.82",
-    "asset": "zaoshuji-setup-6.13.82.exe",
-    "size": 72874000,
-    "sha256": "3ab10892c2e04763b9a5aa824c17fd14e9d1626b3b9617ec7289fcd3f70fcc13",
+    "version": "6.13.83",
+    "tag": "v6.13.83",
+    "asset": "zaoshuji-setup-6.13.83.exe",
+    "size": 72878485,
+    "sha256": "6dc7cc392619c592c27076dd6c01347f0058d8596d68a58cbcdc4d3126a3f37e",
     "notes": "全库搜索 / 灵感存细纲 / 写完自检 / 写作统计 / 细纲对照 / 导出单文件",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.02",
-    "tag": "v1.7.02",
-    "asset": "zaoshuji-pro-setup-1.7.02.exe",
-    "size": 73538192,
-    "sha256": "8a57080c1155c2bce445139500fe8c91760cf708ae7ed94b48f352de5b3fd1f9",
+    "version": "1.7.03",
+    "tag": "v1.7.03",
+    "asset": "zaoshuji-pro-setup-1.7.03.exe",
+    "size": 73541534,
+    "sha256": "40bbfa9f485e59d9be5491f11d2b6b2349f71eac8e1230244c01d43fc6888c32",
     "notes": "同个人版：搜索、灵感存细纲、写完自检、写作统计、细纲对照、导出单文件",
     "updated": "2026-12-05"
   }
