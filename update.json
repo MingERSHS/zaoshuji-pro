@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.105",
-    "tag": "v6.13.105",
-    "asset": "zaoshuji-setup-6.13.105.exe",
-    "size": 72914718,
-    "sha256": "03e15cdb31958013fce63f80f31253afcfe6343c7e1ae8c0366ea85b4c5f8f32",
-    "notes": "对白硬要求让位内心戏文风卡；段落长短不再削平",
+    "version": "6.13.111",
+    "tag": "v6.13.111",
+    "asset": "zaoshuji-setup-6.13.111.exe",
+    "size": 73205516,
+    "sha256": "2b2ac94340d82468655cd578daf12128bb55c56d8c437864b4734d04cab77df2",
+    "notes": "字数三道硬卡 + AI 率体检 12 项；朱雀人工率稳定 96% 附近",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.25",
-    "tag": "v1.7.25",
-    "asset": "zaoshuji-pro-setup-1.7.25.exe",
-    "size": 73576964,
-    "sha256": "0305ce6e2ed47eae2b618f8dfffd82b8b3594d8056dbdd6867f35e3a1a8689b3",
-    "notes": "同个人版：修人工率",
+    "version": "1.7.31",
+    "tag": "v1.7.31",
+    "asset": "zaoshuji-pro-setup-1.7.31.exe",
+    "size": 73647670,
+    "sha256": "872e3e7ee982a6d11d4158dd0961aacc4d45f2662177cb078b93e187925589fd",
+    "notes": "同个人版：字数硬卡 + AI 率体检；朱雀人工率稳定 96% 附近",
     "updated": "2026-12-05"
   }
 }
