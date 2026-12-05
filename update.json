@@ -1,20 +1,20 @@
 {
   "personal": {
-    "version": "6.13.94",
-    "tag": "v6.13.94",
-    "asset": "zaoshuji-setup-6.13.94.exe",
-    "size": 72894646,
-    "sha256": "a65591bc000d2ef4c52a1b5eaf548ea05f8439d93d70adbadb88c18dce36cf69",
-    "notes": "修空白提示条：伏笔/守门提示没内容时不再显示",
+    "version": "6.13.95",
+    "tag": "v6.13.95",
+    "asset": "zaoshuji-setup-6.13.95.exe",
+    "size": 72895331,
+    "sha256": "bcbc240512b0de342f7b17f2a2cdf3fee4b43a16e1feb0097239f01b3aba3f8b",
+    "notes": "文风宪法新增「句子的收束」；注入去掉附录后按 9000 字送",
     "updated": "2026-12-05"
   },
   "pro": {
-    "version": "1.7.14",
-    "tag": "v1.7.14",
-    "asset": "zaoshuji-pro-setup-1.7.14.exe",
-    "size": 73555974,
-    "sha256": "90adc7050f021bc83ff1345d766fc0d64fbc2ff4f0190d5f7fd9f5aaa2b3f69a",
-    "notes": "同个人版：修空白提示条",
+    "version": "1.7.15",
+    "tag": "v1.7.15",
+    "asset": "zaoshuji-pro-setup-1.7.15.exe",
+    "size": 73559506,
+    "sha256": "36b046ad35e3fdf008cb59f88695b32bcbc327f85790cf7f162f94cb2078dd9b",
+    "notes": "同个人版：文风宪法「句子的收束」+ 注入范围扩大",
     "updated": "2026-12-05"
   }
 }
