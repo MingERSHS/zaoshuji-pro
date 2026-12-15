@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.19",
-    "tag": "v1.8.19",
-    "asset": "zaoshuji-pro-setup-1.8.19.exe",
-    "size": 74586391,
-    "sha256": "8bb4b706b6051d9f8c3dee67e8e2ddf0eb97ccab7213dbc69a764b8b3f7edab7",
-    "notes": "写作台新增「粘贴正文提细纲」：粘一章正文，AI 拆出六项细纲（目标/阻碍/中断转折/新增信息/情绪变化/结尾钩子），一键导入章节任务卡",
+    "version": "1.8.20",
+    "tag": "v1.8.20",
+    "asset": "zaoshuji-pro-setup-1.8.20.exe",
+    "size": 74586602,
+    "sha256": "c49ed46090bee1d8ae1d2fff4d48ca83e258fc9599feba38c8614afef9585514",
+    "notes": "顶栏精简：「Humanizer 去味」「AI 味检测」收进右上角「更多 ▾」菜单",
     "updated": "2026-12-15"
   }
 }
