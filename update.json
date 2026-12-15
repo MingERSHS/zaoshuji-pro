@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.17",
-    "tag": "v1.8.17",
-    "asset": "zaoshuji-pro-setup-1.8.17.exe",
-    "size": 74577188,
-    "sha256": "dd1bbdc1c7ef561df8f23fbfeefcc0a8d7d5b6deb64b46ea4e3a289dc1396442",
-    "notes": "修 AI 率体检 / AI 率趋势 / AI 文特征 / 流水线四个弹窗关不掉（关闭按钮/遮罩/ESC 都能关）；技能抽屉写清生效方式",
+    "version": "1.8.18",
+    "tag": "v1.8.18",
+    "asset": "zaoshuji-pro-setup-1.8.18.exe",
+    "size": 74580626,
+    "sha256": "7fcb7284a1fe1f7b85debb2b171502a512e561edcd89f3e3d3d34d48683d4c4e",
+    "notes": "修工坊对话「书内」模式读不到正文：中文数字章号（第一章 / 第二章）也能认，问到哪章带哪章原文；没写的章带上一章，没点到章节也带已写章节清单和首尾章节目选",
     "updated": "2026-12-15"
   }
 }
