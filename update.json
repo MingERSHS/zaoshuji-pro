@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.7.31",
-    "tag": "v1.7.31",
-    "asset": "zaoshuji-pro-setup-1.7.31.exe",
-    "size": 73647670,
-    "sha256": "872e3e7ee982a6d11d4158dd0961aacc4d45f2662177cb078b93e187925589fd",
-    "notes": "同个人版：字数硬卡 + AI 率体检；朱雀人工率稳定 96% 附近",
-    "updated": "2026-12-05"
+    "version": "1.8.15",
+    "tag": "v1.8.15",
+    "asset": "zaoshuji-pro-setup-1.8.15.exe",
+    "size": 74253840,
+    "sha256": "c5cb0beb40a1d821d54a81ff7b14da17178bb42f3604dd16de11a0f0568e43dc",
+    "notes": "能过朱雀 ≠ 能签约；AI 文特征 17 条（三X 补量词、对白三明治、破折号解释）；写正文硬规则 11 条（时间跳要落变化 / 一个意思只说一次 / 配角有自己的目标）",
+    "updated": "2026-12-15"
   }
 }
