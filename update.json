@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.21",
-    "tag": "v1.8.21",
-    "asset": "zaoshuji-pro-setup-1.8.21.exe",
-    "size": 74586172,
-    "sha256": "ea6e5d10210c0b74ea714c13ef3cbc96ff6abb9b105874f72e49c718a30eae52",
-    "notes": "排六拍时把作者写的「一句话」和「章节任务卡」六项带进提示词，六拍按作者内容排，不许另起炉灶",
+    "version": "1.8.22",
+    "tag": "v1.8.22",
+    "asset": "zaoshuji-pro-setup-1.8.22.exe",
+    "size": 74587139,
+    "sha256": "593e248ea635c52dbea1c08ada67c25df33a63c65acbbd45c9a3213fd8c1e2ce",
+    "notes": "修「只评当前章」报错；排六拍弹窗可以改功能/字数/内容，按改过的拍子写",
     "updated": "2026-12-15"
   }
 }
