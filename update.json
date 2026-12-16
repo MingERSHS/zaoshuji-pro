@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.20",
-    "tag": "v1.8.20",
-    "asset": "zaoshuji-pro-setup-1.8.20.exe",
-    "size": 74586602,
-    "sha256": "c49ed46090bee1d8ae1d2fff4d48ca83e258fc9599feba38c8614afef9585514",
-    "notes": "顶栏精简：「Humanizer 去味」「AI 味检测」收进右上角「更多 ▾」菜单",
+    "version": "1.8.21",
+    "tag": "v1.8.21",
+    "asset": "zaoshuji-pro-setup-1.8.21.exe",
+    "size": 74586172,
+    "sha256": "ea6e5d10210c0b74ea714c13ef3cbc96ff6abb9b105874f72e49c718a30eae52",
+    "notes": "排六拍时把作者写的「一句话」和「章节任务卡」六项带进提示词，六拍按作者内容排，不许另起炉灶",
     "updated": "2026-12-15"
   }
 }
