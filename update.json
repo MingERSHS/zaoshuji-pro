@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.27",
-    "tag": "v1.8.27",
-    "asset": "zaoshuji-pro-setup-1.8.27.exe",
-    "size": 74637866,
-    "sha256": "d036802959f6fee76a5b53d052585cf144d0d2080a66e3ecfa36f9331e3d87db",
-    "notes": "四份网文资料落地：投稿体检（编辑审稿 26 项 100 分）、题材公式（8 条赛道）、大纲七步、关系五要素、任务卡行动、目标推进",
+    "version": "1.8.28",
+    "tag": "v1.8.28",
+    "asset": "zaoshuji-pro-setup-1.8.28.exe",
+    "size": 74823369,
+    "sha256": "ffbf8f4e2aa353fdecdfb48452fa0023f0b19489626e6dbce21de7cccd1ca8cf",
+    "notes": "入口挪位：投稿体检 / 题材公式 / 合规检查上顶栏；大纲七步进大纲面板并读人物设定、世界观设定；更多菜单和评价弹窗可滚动",
     "updated": "2026-12-16"
   }
 }
