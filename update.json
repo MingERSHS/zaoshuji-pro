@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.22",
-    "tag": "v1.8.22",
-    "asset": "zaoshuji-pro-setup-1.8.22.exe",
-    "size": 74587139,
-    "sha256": "593e248ea635c52dbea1c08ada67c25df33a63c65acbbd45c9a3213fd8c1e2ce",
-    "notes": "修「只评当前章」报错；排六拍弹窗可以改功能/字数/内容，按改过的拍子写",
+    "version": "1.8.23",
+    "tag": "v1.8.23",
+    "asset": "zaoshuji-pro-setup-1.8.23.exe",
+    "size": 74587085,
+    "sha256": "5f0f4e88960db4e25936a48c6c550eb2178cb414025b39613fef3c44fbf799cc",
+    "notes": "对比功能每处改动可自选了用原句还是新句（含把删掉的句子放回），右边新版和正文跟着换",
     "updated": "2026-12-15"
   }
 }
