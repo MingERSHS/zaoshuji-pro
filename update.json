@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.24",
-    "tag": "v1.8.24",
-    "asset": "zaoshuji-pro-setup-1.8.24.exe",
-    "size": 74591523,
-    "sha256": "a9a9aeb24547696e174029e4fd35d889f8d5a61fe2ed3bc3b6f7796c195e7bd2",
-    "notes": "回车 = 发送 / 确认：输入框回车直接发送（Shift+Enter 换行），弹窗回车直接点主按钮",
+    "version": "1.8.25",
+    "tag": "v1.8.25",
+    "asset": "zaoshuji-pro-setup-1.8.25.exe",
+    "size": 74596847,
+    "sha256": "eade5f93b56aba3ed9e532864b50417729550b73b93240fd55c0a9782d973ba9",
+    "notes": "写作台正文框加「放大」：一键把这一章弹到大窗口里看 / 抄，能调字号、复制全文",
     "updated": "2026-12-16"
   }
 }
