@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.25",
-    "tag": "v1.8.25",
-    "asset": "zaoshuji-pro-setup-1.8.25.exe",
-    "size": 74596847,
-    "sha256": "eade5f93b56aba3ed9e532864b50417729550b73b93240fd55c0a9782d973ba9",
-    "notes": "写作台正文框加「放大」：一键把这一章弹到大窗口里看 / 抄，能调字号、复制全文",
+    "version": "1.8.26",
+    "tag": "v1.8.26",
+    "asset": "zaoshuji-pro-setup-1.8.26.exe",
+    "size": 74596535,
+    "sha256": "02b5e8d6a423449def2664f98df8340e39a61459d38fe4638e89554ed6d5a89a",
+    "notes": "放大窗改密：字 18 号起、行距 1.7、撑满窗口；窗口尽量铺满屏幕，一屏看更多",
     "updated": "2026-12-16"
   }
 }
