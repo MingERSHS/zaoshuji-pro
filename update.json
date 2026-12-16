@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.23",
-    "tag": "v1.8.23",
-    "asset": "zaoshuji-pro-setup-1.8.23.exe",
-    "size": 74587085,
-    "sha256": "5f0f4e88960db4e25936a48c6c550eb2178cb414025b39613fef3c44fbf799cc",
-    "notes": "对比功能每处改动可自选了用原句还是新句（含把删掉的句子放回），右边新版和正文跟着换",
-    "updated": "2026-12-15"
+    "version": "1.8.24",
+    "tag": "v1.8.24",
+    "asset": "zaoshuji-pro-setup-1.8.24.exe",
+    "size": 74591523,
+    "sha256": "a9a9aeb24547696e174029e4fd35d889f8d5a61fe2ed3bc3b6f7796c195e7bd2",
+    "notes": "回车 = 发送 / 确认：输入框回车直接发送（Shift+Enter 换行），弹窗回车直接点主按钮",
+    "updated": "2026-12-16"
   }
 }
