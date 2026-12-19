@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.29",
-    "tag": "v1.8.29",
-    "asset": "zaoshuji-pro-setup-1.8.29.exe",
-    "size": 74847740,
-    "sha256": "c41a9db915a13205d5fc821a0c7c65aef10152d5a1290353f755fb80955d5cf5",
-    "notes": "新增讨论团独立窗口（编辑 / 读者 / 挑刺 / 主持，展开思考默认收起）+ 点评文库（单独导书，也可参考参照文库）",
+    "version": "1.8.30",
+    "tag": "v1.8.30",
+    "asset": "zaoshuji-pro-setup-1.8.30.exe",
+    "size": 74847626,
+    "sha256": "adc7bbd916a916c396f77ce61d7da4d9485c03bb7301454f09dbff53e89549d5",
+    "notes": "修讨论团粘贴导入没反应：库旁直接提示、粘贴框隐藏生效、桥接上限放宽到 32MiB 可贴整本书",
     "updated": "2026-12-16"
   }
 }
