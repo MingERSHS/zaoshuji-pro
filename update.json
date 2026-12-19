@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.30",
-    "tag": "v1.8.30",
-    "asset": "zaoshuji-pro-setup-1.8.30.exe",
-    "size": 74847626,
-    "sha256": "adc7bbd916a916c396f77ce61d7da4d9485c03bb7301454f09dbff53e89549d5",
-    "notes": "修讨论团粘贴导入没反应：库旁直接提示、粘贴框隐藏生效、桥接上限放宽到 32MiB 可贴整本书",
+    "version": "1.8.31",
+    "tag": "v1.8.31",
+    "asset": "zaoshuji-pro-setup-1.8.31.exe",
+    "size": 74848266,
+    "sha256": "90b33883ef3330081f9386e6e2189ed1aef1fb1ea741b9dc40be972e9368a5f5",
+    "notes": "讨论团挪到右下角思考/灵感/对话浮钮那排；主窗口初始按屏幕铺大（如 2460×1320）",
     "updated": "2026-12-16"
   }
 }
