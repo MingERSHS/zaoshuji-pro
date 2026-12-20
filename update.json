@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.34",
-    "tag": "v1.8.34",
-    "asset": "zaoshuji-pro-setup-1.8.34.exe",
-    "size": 74861305,
-    "sha256": "c75c77f3b66603ef5bc7f8c0f1e9b95382baf7af329c4ef4021cd4b9da53130b",
-    "notes": "顶栏：书名下拉挪到永久授权徽标右边，投稿体检/题材公式/合规检查跟其他功能排一起；删掉顶栏的「粘贴正文提细纲」（只留右栏入口）",
+    "version": "1.8.35",
+    "tag": "v1.8.35",
+    "asset": "zaoshuji-pro-setup-1.8.35.exe",
+    "size": 74864962,
+    "sha256": "69b84751edcf186562bbde3335ad391451b7365a9ed1b4d977bf7656ac90fb83",
+    "notes": "大纲界面加「导入大纲」：txt/md/docx 按标题拆条直接进大纲表（不融合、不调 AI）",
     "updated": "2026-12-21"
   }
 }
