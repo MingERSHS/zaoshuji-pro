@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.35",
-    "tag": "v1.8.35",
-    "asset": "zaoshuji-pro-setup-1.8.35.exe",
-    "size": 74864962,
-    "sha256": "69b84751edcf186562bbde3335ad391451b7365a9ed1b4d977bf7656ac90fb83",
-    "notes": "大纲界面加「导入大纲」：txt/md/docx 按标题拆条直接进大纲表（不融合、不调 AI）",
+    "version": "1.8.36",
+    "tag": "v1.8.36",
+    "asset": "zaoshuji-pro-setup-1.8.36.exe",
+    "size": 74876951,
+    "sha256": "c46ebf26e02627dc9081e4801aab32a8075f7c29b830e0eb85ed4ac09bbe9d9f",
+    "notes": "加「本地网页版」：启动脚本起服务、浏览器打开即用，数据和授权还是本机那套；独立小窗改新标签页",
     "updated": "2026-12-21"
   }
 }
