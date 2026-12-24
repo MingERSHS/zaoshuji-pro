@@ -1,11 +1,11 @@
 {
   "pro": {
-    "version": "1.8.36",
-    "tag": "v1.8.36",
-    "asset": "zaoshuji-pro-setup-1.8.36.exe",
-    "size": 74876951,
-    "sha256": "c46ebf26e02627dc9081e4801aab32a8075f7c29b830e0eb85ed4ac09bbe9d9f",
-    "notes": "加「本地网页版」：启动脚本起服务、浏览器打开即用，数据和授权还是本机那套；独立小窗改新标签页",
-    "updated": "2026-12-21"
+    "version": "1.8.37",
+    "tag": "v1.8.37",
+    "asset": "zaoshuji-pro-setup-1.8.37.exe",
+    "size": 74878739,
+    "sha256": "478f4dc0b0cac170552a74b66952dbf84b2ba6bfaa710338f8711f4abdf5fc79",
+    "notes": "修「按正文识别出场人物」只认得出主角：人物库名字带空格/括号或正文只写名时认不出来，现在全名、去空格括号、姓、名、罗马音都认",
+    "updated": "2026-12-24"
   }
 }
